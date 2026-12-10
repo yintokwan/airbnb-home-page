@@ -1,0 +1,24 @@
+.page-Home {
+  display: flex;
+  flex-direction: column;
+}
+.page-Home__hero {
+  padding: var(--spacing-1200) var(--spacing-800);
+}
+.page-Home__stays {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--spacing-600);
+  padding: var(--spacing-800);
+}
+.page-Home__inspiration {
+  padding: var(--spacing-1200) var(--spacing-800);
+}
+.page-Home__footer {
+  padding: var(--spacing-1200) var(--spacing-800);
+}
+.page-Home__actions {
+  display: flex;
+  justify-content: center;
+  padding: var(--spacing-800);
+}

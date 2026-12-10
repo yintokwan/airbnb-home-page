@@ -1,0 +1,28 @@
+/* Callouts — semantic/layout tokens only */
+.ds-callouts {
+  padding: calc(var(--spacing) * 4);
+  border-radius: var(--radius-md);
+  font-family: var(--font-sans);
+  font-size: var(--text-body-1);
+  border: var(--border-width-thin) solid transparent;
+}
+
+.ds-callouts--success {
+  background: var(--color-success);
+  color: var(--color-bg);
+}
+
+.ds-callouts--error {
+  background: var(--color-danger);
+  color: var(--color-bg);
+}
+
+.ds-callouts--warning {
+  background: var(--color-warning);
+  color: var(--color-bg);
+}
+
+.ds-callouts--info {
+  background: var(--color-info);
+  color: var(--color-bg);
+}

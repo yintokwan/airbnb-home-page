@@ -1,0 +1,18 @@
+/* Card — semantic/layout 토큰만 참조한다. primitive 직접 참조 금지(G1). */
+.ds-card {
+  display: flex;
+  flex-direction: column;
+  border-radius: calc(var(--spacing) * 3);
+  background: var(--color-bg);
+  box-shadow: var(--shadow-elevation-03);
+  color: var(--color-text);
+  font-family: var(--font-sans);
+  font-size: var(--text-body-1);
+  line-height: var(--leading-normal);
+  overflow: hidden;
+}
+
+.ds-card:focus-visible {
+  outline: calc(var(--spacing) * 0.5) solid var(--color-primary);
+  outline-offset: calc(var(--spacing) * 0.5);
+}

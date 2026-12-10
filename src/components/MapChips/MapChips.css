@@ -1,0 +1,36 @@
+/* MapChips — semantic/layout tokens only */
+.ds-map-chips {
+  display: flex;
+  gap: calc(var(--spacing) * 5); /* 20px */
+  overflow-x: auto;
+  padding: calc(var(--spacing) * 2) 0;
+}
+
+.ds-map-chips__chip {
+  flex-shrink: 0;
+  padding: calc(var(--spacing) * 2.5) calc(var(--spacing) * 4);
+  border: var(--border-width-thin) solid var(--color-border);
+  border-radius: calc(var(--radius-full));
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-sans);
+  font-size: var(--text-body-2); /* 14px */
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background var(--duration-fast) var(--ease-standard),
+              color var(--duration-fast) var(--ease-standard);
+}
+
+.ds-map-chips__chip:hover {
+  background: var(--color-surface);
+}
+
+.ds-map-chips__chip--selected {
+  background: var(--color-text);
+  color: var(--color-bg);
+  border-color: var(--color-text);
+}
+
+.ds-map-chips__chip--selected:hover {
+  background: var(--color-text);
+}

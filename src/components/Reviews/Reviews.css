@@ -1,0 +1,23 @@
+/* Reviews — semantic/layout tokens only */
+.ds-reviews {
+  display: flex;
+  align-items: center;
+  gap: calc(var(--spacing) * 2);
+  color: var(--color-text);
+  font-family: var(--font-sans);
+  font-size: var(--text-body-2);
+}
+
+.ds-reviews__stars {
+  display: flex;
+  gap: 2px;
+  color: var(--color-text);
+}
+
+.ds-reviews__rating {
+  font-weight: var(--font-weight-medium);
+}
+
+.ds-reviews__count {
+  color: var(--color-text-secondary);
+}
