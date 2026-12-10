@@ -1,7 +1,7 @@
 ---
 kind: page
 site: Airbnb
-revision: 33
+revision: 36
 status: approved
 source_ref: Figma nodes 389:2752 (Home), 812:1056 (Booking), 812:393 (Listing Detail)
 facts_complete: true
@@ -252,7 +252,16 @@ Rebuild all 3 pages from Figma designs with correct structure and content.
             {"id": "notice-card", "component": "Card", "props": {}, "children": ["Rare find! This place is usually booked"], "states": ["default"]}
           ]
         }
-      ]
+      ],
+      "layout": {
+        "root": {"display": "flex", "flex-direction": "column"},
+        "title-row": {"display": "flex", "align-items": "center", "gap": "var(--spacing-600)"},
+        "step1": {"padding": "var(--spacing-600) 0 0"},
+        "step2": {"padding": "0"},
+        "step3": {"padding": "0"},
+        "summary": {"padding": "0"},
+        "notice": {"padding": "0"}
+      }
     }
   ]
 }

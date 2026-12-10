@@ -1,0 +1,24 @@
+.page-BookingConfirmation {
+  display: flex;
+  flex-direction: column;
+}
+.page-BookingConfirmation__title-row {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-600);
+}
+.page-BookingConfirmation__step1 {
+  padding: var(--spacing-600) 0 0;
+}
+.page-BookingConfirmation__step2 {
+  padding: 0;
+}
+.page-BookingConfirmation__step3 {
+  padding: 0;
+}
+.page-BookingConfirmation__summary {
+  padding: 0;
+}
+.page-BookingConfirmation__notice {
+  padding: 0;
+}
