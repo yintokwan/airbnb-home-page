@@ -664,6 +664,225 @@
         "decision": "approved",
         "tokensHash": "b35939ca5d815b54ad4c1945cafc1fb2d3212d1fff3d48ac611a9ce6ac1e98c9"
       }
+    },
+    "RadioButton": {
+      "reviewVersion": 2,
+      "reviewer": "owen",
+      "source": {
+        "kind": "figma",
+        "ref": "https://www.figma.com/design/v6Q01qS9Xj3TX5clVglDad/testing-Airbnb-UI-Kit--Community---Copy---Copy-?node-id=234-2400"
+      },
+      "scope": [
+        {
+          "props": {
+            "orientation": "vertical",
+            "size": "sm"
+          },
+          "states": [
+            "default",
+            "hover",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "orientation": "horizontal",
+            "size": "sm"
+          },
+          "states": [
+            "default",
+            "hover",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "orientation": "vertical",
+            "size": "lg"
+          },
+          "states": [
+            "default",
+            "hover",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "orientation": "vertical",
+            "size": "sm",
+            "disabled": true
+          },
+          "states": [
+            "default",
+            "disabled"
+          ]
+        },
+        {
+          "props": {
+            "orientation": "horizontal",
+            "size": "sm",
+            "disabled": true
+          },
+          "states": [
+            "default",
+            "disabled"
+          ]
+        },
+        {
+          "props": {
+            "orientation": "horizontal",
+            "size": "lg"
+          },
+          "states": [
+            "default",
+            "hover",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "orientation": "horizontal",
+            "size": "lg",
+            "disabled": true
+          },
+          "states": [
+            "default",
+            "disabled"
+          ]
+        }
+      ],
+      "evidenceId": "Storybook: VerticalGroup, HorizontalGroup, Small, Large, SingleRadio, Disabled, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix; appearance:true, pointer:true, keyboard:true, disabled:true; ",
+      "reviewedAt": "2026-12-10T07:17:17.199Z",
+      "note": "",
+      "checklist": [
+        {
+          "id": "appearance",
+          "passed": true
+        },
+        {
+          "id": "pointer",
+          "passed": true
+        },
+        {
+          "id": "keyboard",
+          "passed": true
+        },
+        {
+          "id": "disabled",
+          "passed": true
+        }
+      ],
+      "examples": [
+        {
+          "story": "VerticalGroup",
+          "file": "src/components/RadioButton/RadioButton.stories.tsx",
+          "props": {
+            "orientation": "vertical",
+            "size": "sm"
+          }
+        },
+        {
+          "story": "HorizontalGroup",
+          "file": "src/components/RadioButton/RadioButton.stories.tsx",
+          "props": {
+            "orientation": "horizontal",
+            "size": "sm"
+          }
+        },
+        {
+          "story": "Small",
+          "file": "src/components/RadioButton/RadioButton.stories.tsx",
+          "props": {
+            "orientation": "vertical",
+            "size": "sm"
+          }
+        },
+        {
+          "story": "Large",
+          "file": "src/components/RadioButton/RadioButton.stories.tsx",
+          "props": {
+            "orientation": "vertical",
+            "size": "lg"
+          }
+        },
+        {
+          "story": "SingleRadio",
+          "file": "src/components/RadioButton/RadioButton.stories.tsx",
+          "props": {
+            "orientation": "horizontal",
+            "size": "sm"
+          }
+        },
+        {
+          "story": "Disabled",
+          "file": "src/components/RadioButton/RadioButton.stories.tsx",
+          "props": {
+            "orientation": "vertical",
+            "size": "sm",
+            "disabled": true
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/RadioButton/RadioButton.stories.tsx",
+          "props": {
+            "orientation": "horizontal",
+            "size": "sm"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/RadioButton/RadioButton.stories.tsx",
+          "props": {
+            "orientation": "horizontal",
+            "size": "sm",
+            "disabled": true
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/RadioButton/RadioButton.stories.tsx",
+          "props": {
+            "orientation": "horizontal",
+            "size": "lg"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/RadioButton/RadioButton.stories.tsx",
+          "props": {
+            "orientation": "horizontal",
+            "size": "lg",
+            "disabled": true
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/RadioButton/RadioButton.stories.tsx",
+          "props": {
+            "orientation": "vertical",
+            "size": "sm"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/RadioButton/RadioButton.stories.tsx",
+          "props": {
+            "orientation": "vertical",
+            "size": "lg"
+          }
+        }
+      ],
+      "behavior": {
+        "decision": "approved",
+        "codeHash": "99347b27df319b2ab2cd3b834b67ab049c84ab3d9a5c6959782fefff210ef8c0",
+        "cssHash": "5fdc8f938a65aa94d0fb66ccec85f6031df9c2bbb62188b52b84e663aab57f6c",
+        "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de"
+      },
+      "visual": {
+        "decision": "approved",
+        "tokensHash": "b35939ca5d815b54ad4c1945cafc1fb2d3212d1fff3d48ac611a9ce6ac1e98c9"
+      }
     }
   },
   "history": [

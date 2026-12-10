@@ -1,9 +1,9 @@
-<!-- @ds-generated a724752eef76b2b5 — `pnpm ds:gen` 이 만든 파일입니다.
+<!-- @ds-generated 75b1fca3dd7cb00c — `pnpm ds:gen` 이 만든 파일입니다.
    Made from the real public exports, starter baseline and student review versions
    직접 고치면 다음 생성 때 충돌로 보고되고 덮어쓰지 않습니다. -->
 # Parts catalog
 
-Schema: 1; Inventory: 6e554ff51ec3a7ea76ed4cb3d628883202d94e370e566eb5e2c82c4aa68e11af; Tokens: b35939ca5d815b54ad4c1945cafc1fb2d3212d1fff3d48ac611a9ce6ac1e98c9
+Schema: 1; Inventory: 906867addcadb37e0a2492f28ee3efac6f13511199155a277356c9a1ecf73810; Tokens: b35939ca5d815b54ad4c1945cafc1fb2d3212d1fff3d48ac611a9ce6ac1e98c9
 
 Look up parts: pnpm ds:catalog [part names...]. The command only reads the current code, starter baseline and student review records and works out the latest state.
 An unchanged starter part can use its full public API and shipped states. A changed part is blocked until the student checks it with pnpm ds:review <Name>; that approval is valid only for the recorded props/states. If only token values change after a student review, behavior approval still counts and visuals become needs_review. Do not use failed, unreadable or stale parts.
@@ -1077,9 +1077,9 @@ Depends on: `pnpm-lock.yaml`, `src/lib/i18n.tsx`
 Role: A radio button for choosing one option from a set.
 Import: `import { RadioButton } from "@/components/RadioButton"`
 Source: `src/components/RadioButton/index.ts`
-Status: stale; API: supported; Page use: blocked; Auto checks: not_run
-Reason: Starter part changed: codeHash, cssHash. The student must run pnpm ds:review RadioButton in a terminal.
-Behavior/structure/API: stale; Visual: stale
+Status: approved_scope; API: supported; Page use: reviewed scope only; Auto checks: not_run
+Reason: Can be used only within the reviewed scope
+Behavior/structure/API: approved_scope; Visual: approved_scope
 
 ### Public props (! = required, ? = optional)
 - `orientation?: RadioButtonOrientation`; default: `"horizontal"`; Figma: Orientation — the layout direction when used as a group (`items`).
@@ -1107,8 +1107,8 @@ Notes written in the code (not proof of review):
 > With `items`, it draws a group with fieldset + legend — moving with the arrow keys is handled by
 > the native radios that share the same name. ref points to the input for a single radio, or to the first input for a group.
 
-Review scope: `[]`
-Review evidence: `null`
+Review scope: `[{"props":{"orientation":"vertical","size":"sm"},"states":["default","hover","focus"]},{"props":{"orientation":"horizontal","size":"sm"},"states":["default","hover","focus"]},{"props":{"orientation":"vertical","size":"lg"},"states":["default","hover","focus"]},{"props":{"orientation":"vertical","size":"sm","disabled":true},"states":["default","disabled"]},{"props":{"orientation":"horizontal","size":"sm","disabled":true},"states":["default","disabled"]},{"props":{"orientation":"horizontal","size":"lg"},"states":["default","hover","focus"]},{"props":{"orientation":"horizontal","size":"lg","disabled":true},"states":["default","disabled"]}]`
+Review evidence: `{"reviewer":"owen","evidenceId":"Storybook: VerticalGroup, HorizontalGroup, Small, Large, SingleRadio, Disabled, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix; appearance:true, pointer:true, keyboard:true, disabled:true; ","reviewedAt":"2026-12-10T07:17:17.199Z","source":{"kind":"figma","ref":"https://www.figma.com/design/v6Q01qS9Xj3TX5clVglDad/testing-Airbnb-UI-Kit--Community---Copy---Copy-?node-id=234-2400"}}`
 Versions: `{"codeHash":"99347b27df319b2ab2cd3b834b67ab049c84ab3d9a5c6959782fefff210ef8c0","cssHash":"5fdc8f938a65aa94d0fb66ccec85f6031df9c2bbb62188b52b84e663aab57f6c","dependencyHash":"46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de","tokensHash":"b35939ca5d815b54ad4c1945cafc1fb2d3212d1fff3d48ac611a9ce6ac1e98c9"}`
 Depends on: `pnpm-lock.yaml`
 

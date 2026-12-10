@@ -1,9 +1,16 @@
-// ds-page-plan: docs/plans/pages/Airbnb.md 53f9c1e8a4eb3a0fe413258b0eb232381189f38f3c3c74d88c57bd78571bc844
-import { Card } from "@/components/Card";
+// ds-page-plan: docs/plans/pages/Airbnb.md c6907ca0421e30dc75e9142565d9ad1cb59f60e21864c5aed19d002abf6f8edd
+import { useState } from "react";
 import { Navigation } from "@/components/Navigation";
+import { IconButton } from "@/components/IconButton";
+import { Text } from "@/components/Text";
+import { Card } from "@/components/Card";
+import { Button } from "@/components/Button";
+import { Link } from "@/components/Link";
+import { RadioButton } from "@/components/RadioButton";
 import "./BookingConfirmationPage.css";
 
 export default function BookingConfirmationPage() {
+  const [selectedPayment, setSelectedPayment] = useState<string | undefined>(undefined);
 
-  return (<main className="page-BookingConfirmation"><section className="page-BookingConfirmation__header" data-section="header"><Navigation key="nav" type={"Main Navigation"}></Navigation></section><section className="page-BookingConfirmation__content" data-section="content"><Card key="card">{"Booking confirmed"}</Card></section></main>);
+  return (<main className="page-BookingConfirmation"><section className="page-BookingConfirmation__header" data-section="header"><Navigation key="nav" type={"Main Navigation"}></Navigation></section><section className="page-BookingConfirmation__title-row" data-section="title-row"><IconButton key="back-btn" variant={"secondary"} size={"md"} label={"Go back"}></IconButton><Text key="page-title" as={"h1"} variant={"title"}>{"Confirm and pay"}</Text></section><section className="page-BookingConfirmation__step1" data-section="step1"><Card key="step1-card">{"1. Choose when to pay"}</Card><RadioButton key="step1-radios" orientation={"vertical"} items={[{"value":"pay-now","label":"Pay £340.91 now"},{"value":"pay-later","label":"Pay £0 now · £340.91 charged on 13 Jan 2027. No extra fees."},{"value":"klarna","label":"Pay in 3 payments with Klarna · 3 payments of £113.63 each (0% APR)."}]} selected={selectedPayment} onSelectedChange={setSelectedPayment}></RadioButton><Button key="step1-next" variant={"primary"} size={"m"}>{"Next"}</Button></section><section className="page-BookingConfirmation__step2" data-section="step2"><Card key="step2-card">{"2. Add a payment method"}</Card></section><section className="page-BookingConfirmation__step3" data-section="step3"><Card key="step3-card">{"3. Review your reservation"}</Card></section><section className="page-BookingConfirmation__summary" data-section="summary"><Card key="summary-card">{"STAY 2572"}</Card><Text key="summary-rating">{"4.98 (487) · Guest favourite"}</Text><Text key="summary-cancellation">{"Free cancellation · Cancel before 21 January for a full refund."}</Text><Link key="summary-full-policy" href={"#"}>{"Full policy"}</Link><Text key="summary-dates-label">{"Dates"}</Text><Text key="summary-dates">{"22–24 Jan 2027"}</Text><Button key="summary-dates-change" variant={"tertiary"} size={"s"}>{"Change"}</Button><Text key="summary-guests-label">{"Guests"}</Text><Text key="summary-guests">{"1 adult"}</Text><Button key="summary-guests-change" variant={"tertiary"} size={"s"}>{"Change"}</Button><Text key="summary-price-label">{"Price details"}</Text><Text key="summary-price">{"2 nights x £170.46"}</Text><Text key="summary-price-total">{"£340.91"}</Text><Text key="summary-total-label">{"Total"}</Text><Text key="summary-total">{"£340.91"}</Text><Link key="summary-currency" href={"#"}>{"GBP"}</Link><Link key="summary-breakdown" href={"#"}>{"Price breakdown"}</Link></section><section className="page-BookingConfirmation__notice" data-section="notice"><Card key="notice-card">{"Rare find! This place is usually booked"}</Card></section></main>);
 }

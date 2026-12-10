@@ -1,8 +1,8 @@
 ---
 kind: page
 site: Airbnb
-revision: 29
-status: review-required
+revision: 33
+status: approved
 source_ref: Figma nodes 389:2752 (Home), 812:1056 (Booking), 812:393 (Listing Detail)
 facts_complete: true
 open_questions: 0
@@ -73,6 +73,30 @@ Rebuild all 3 pages from Figma designs with correct structure and content.
     "Navigation": {
       "codeHash": "f526e5d18517dbeddcf3f924a3af68ad2946dc82d9c68431d2a3292e5f8fa2e3",
       "cssHash": "b2a5ffbc19c382cb2a79f69817c7f00885b9fe5861e148058b253ccdc383c16a",
+      "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de",
+      "tokensHash": "b35939ca5d815b54ad4c1945cafc1fb2d3212d1fff3d48ac611a9ce6ac1e98c9"
+    },
+    "IconButton": {
+      "codeHash": "74a18609328cc083136d57b58a26fec89587b54e70de3fad5944bcb6487a9068",
+      "cssHash": "a27e8a6f1ab6702d959f2edc200e965706d18d29a474486e29f47995835e56c8",
+      "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de",
+      "tokensHash": "b35939ca5d815b54ad4c1945cafc1fb2d3212d1fff3d48ac611a9ce6ac1e98c9"
+    },
+    "Text": {
+      "codeHash": "6a4988876058e71f062874b336212e9d0be9833fcec2949a77409f5818013fd7",
+      "cssHash": "3324044cee78fc329d9cb2df9e9a6eeb153eef8c25f168a79ff797f875a43b5d",
+      "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de",
+      "tokensHash": "b35939ca5d815b54ad4c1945cafc1fb2d3212d1fff3d48ac611a9ce6ac1e98c9"
+    },
+    "Link": {
+      "codeHash": "9f173f62eeda46e00879a04169e253ca60ed733bdb9a40abd07a84319c6b7206",
+      "cssHash": "b366b4d82603603d34e33c7733be2185ef0f163c1b6da7f22616a14a7a9b48bc",
+      "dependencyHash": "dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894",
+      "tokensHash": "b35939ca5d815b54ad4c1945cafc1fb2d3212d1fff3d48ac611a9ce6ac1e98c9"
+    },
+    "RadioButton": {
+      "codeHash": "99347b27df319b2ab2cd3b834b67ab049c84ab3d9a5c6959782fefff210ef8c0",
+      "cssHash": "5fdc8f938a65aa94d0fb66ccec85f6031df9c2bbb62188b52b84e663aab57f6c",
       "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de",
       "tokensHash": "b35939ca5d815b54ad4c1945cafc1fb2d3212d1fff3d48ac611a9ce6ac1e98c9"
     }
@@ -174,9 +198,58 @@ Rebuild all 3 pages from Figma designs with correct structure and content.
           "items": [{"id": "nav", "component": "Navigation", "props": {"type": "Main Navigation"}, "states": ["default"]}]
         },
         {
-          "id": "content",
+          "id": "title-row",
           "items": [
-            {"id": "card", "component": "Card", "props": {}, "children": ["Booking confirmed"], "states": ["default"]}
+            {"id": "back-btn", "component": "IconButton", "props": {"variant": "secondary", "size": "md", "label": "Go back"}, "states": ["default"]},
+            {"id": "page-title", "component": "Text", "props": {"as": "h1", "variant": "title"}, "children": ["Confirm and pay"], "states": ["default"]}
+          ]
+        },
+        {
+          "id": "step1",
+          "items": [
+            {"id": "step1-card", "component": "Card", "props": {}, "children": ["1. Choose when to pay"], "states": ["default"]},
+            {"id": "step1-radios", "component": "RadioButton", "props": {"orientation": "vertical"}, "states": ["default"]},
+            {"id": "step1-next", "component": "Button", "props": {"variant": "primary", "size": "m"}, "children": ["Next"], "states": ["default"]}
+          ]
+        },
+        {
+          "id": "step2",
+          "items": [
+            {"id": "step2-card", "component": "Card", "props": {}, "children": ["2. Add a payment method"], "states": ["default"]}
+          ]
+        },
+        {
+          "id": "step3",
+          "items": [
+            {"id": "step3-card", "component": "Card", "props": {}, "children": ["3. Review your reservation"], "states": ["default"]}
+          ]
+        },
+        {
+          "id": "summary",
+          "items": [
+            {"id": "summary-card", "component": "Card", "props": {}, "children": ["STAY 2572"], "states": ["default"]},
+            {"id": "summary-rating", "component": "Text", "props": {}, "children": ["4.98 (487) · Guest favourite"], "states": ["default"]},
+            {"id": "summary-cancellation", "component": "Text", "props": {}, "children": ["Free cancellation · Cancel before 21 January for a full refund."], "states": ["default"]},
+            {"id": "summary-full-policy", "component": "Link", "props": {"href": "#"}, "children": ["Full policy"], "states": ["default"]},
+            {"id": "summary-dates-label", "component": "Text", "props": {}, "children": ["Dates"], "states": ["default"]},
+            {"id": "summary-dates", "component": "Text", "props": {}, "children": ["22–24 Jan 2027"], "states": ["default"]},
+            {"id": "summary-dates-change", "component": "Button", "props": {"variant": "tertiary", "size": "s"}, "children": ["Change"], "states": ["default"]},
+            {"id": "summary-guests-label", "component": "Text", "props": {}, "children": ["Guests"], "states": ["default"]},
+            {"id": "summary-guests", "component": "Text", "props": {}, "children": ["1 adult"], "states": ["default"]},
+            {"id": "summary-guests-change", "component": "Button", "props": {"variant": "tertiary", "size": "s"}, "children": ["Change"], "states": ["default"]},
+            {"id": "summary-price-label", "component": "Text", "props": {}, "children": ["Price details"], "states": ["default"]},
+            {"id": "summary-price", "component": "Text", "props": {}, "children": ["2 nights x £170.46"], "states": ["default"]},
+            {"id": "summary-price-total", "component": "Text", "props": {}, "children": ["£340.91"], "states": ["default"]},
+            {"id": "summary-total-label", "component": "Text", "props": {}, "children": ["Total"], "states": ["default"]},
+            {"id": "summary-total", "component": "Text", "props": {}, "children": ["£340.91"], "states": ["default"]},
+            {"id": "summary-currency", "component": "Link", "props": {"href": "#"}, "children": ["GBP"], "states": ["default"]},
+            {"id": "summary-breakdown", "component": "Link", "props": {"href": "#"}, "children": ["Price breakdown"], "states": ["default"]}
+          ]
+        },
+        {
+          "id": "notice",
+          "items": [
+            {"id": "notice-card", "component": "Card", "props": {}, "children": ["Rare find! This place is usually booked"], "states": ["default"]}
           ]
         }
       ]
